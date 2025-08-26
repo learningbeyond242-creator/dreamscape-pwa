@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dreamscape — Sleep Sounds</title>
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/icon-192.png" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Simple offline sleep sounds: rain, ocean, and white noise. Installable PWA." />
+</head>
+<body>
+  <header class="header">
+    <h1>Dreamscape</h1>
+    <p class="subtitle">Sleep Sounds • Offline • Installable</p>
+    <button id="installBtn" class="install" hidden>Install App</button>
+  </header>
+
+  <main class="grid">
+    <div class="card" data-sound="rain">
+      <h2>Rain</h2>
+      <button class="play">Play</button>
+      <input type="range" class="volume" min="0" max="1" step="0.01" value="0.7" />
+    </div>
+    <div class="card" data-sound="ocean">
+      <h2>Ocean</h2>
+      <button class="play">Play</button>
+      <input type="range" class="volume" min="0" max="1" step="0.01" value="0.7" />
+    </div>
+    <div class="card" data-sound="white">
+      <h2>White Noise</h2>
+      <button class="play">Play</button>
+      <input type="range" class="volume" min="0" max="1" step="0.01" value="0.7" />
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>Tip: Add to Home Screen to use offline. © 2025 Dreamscape</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
